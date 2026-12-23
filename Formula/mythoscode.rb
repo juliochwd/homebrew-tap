@@ -1,28 +1,28 @@
 class Mythoscode < Formula
   desc "MythosCode, a coding agent for the terminal"
   homepage "https://mythoscode.dev"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.0/mythoscode-darwin-arm64"
-      sha256 "d2a04b90f0a2515024156c7e18db635a2e7adc235716b919509eca81c5508d5b"
+      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.1/mythoscode-darwin-arm64"
+      sha256 "9453b5989447af8aa2caee29a9b381d1a3765ee02a4af6b54f21045582505f01"
     end
     on_intel do
-      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.0/mythoscode-darwin-x64"
-      sha256 "a4ee8b75fdc2f005ddb58b57eb554e9ea1133025cf16dbc801be66113c12befd"
+      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.1/mythoscode-darwin-x64"
+      sha256 "0d421d004179901920c8a7329ac2eab4c0ba59c99b0e671fd52a15a19161b2e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.0/mythoscode-linux-arm64"
-      sha256 "57cb6a6a09aa6958cabf342613c4c79f47b0c78053b8ab24824407fb59a06f80"
+      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.1/mythoscode-linux-arm64"
+      sha256 "e720e0459ead631179f86474b8dc0ac9c68eee5bfa2fab88d57363babf33ddbc"
     end
     on_intel do
-      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.0/mythoscode-linux-x64"
-      sha256 "4cd9674a9ea6119a1654b0240e2b3cb0c31c8348596264a88722e80d9ee43ce2"
+      url "https://github.com/juliochwd/mythoscode-releases/releases/download/v0.2.1/mythoscode-linux-x64"
+      sha256 "6407baddf3e0206d015f89a546438e46f79a6b5c637b3a860c191b747a7e900c"
     end
   end
 
